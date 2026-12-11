@@ -25,7 +25,8 @@ To create a 3D surface model of a dryer using CATIA Generative Shape Design.
 
 ## Output Screenshot
 
-![Dryer 3D Model](Output.png)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/290450a1-aeb4-456b-8344-68a87e3cb2b7" />
+
 
 ## Result
 
@@ -33,4 +34,4 @@ The 3D surface model of the dryer was successfully represented and exported in S
 
 ## CAD File
 
-https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
