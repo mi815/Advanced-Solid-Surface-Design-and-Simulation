@@ -25,7 +25,8 @@ To create a 3D mechanical frame assembly by combining multiple solid components 
 
 ## Output Screenshot
 
-(Add the final CATIA assembly screenshot here.)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/710f944c-3747-493c-9f51-836c6a5bcf4b" />
+
 
 ## Result
 
@@ -33,4 +34,4 @@ The 3D rectangular frame assembly consisting of four solid components, connectin
 
 ## CAD / Assembly File
 
-(https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p)
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
