@@ -25,11 +25,13 @@ To create a 3D mechanical assembly by combining three individual solid component
 
 ## Output Screenshot
 
-(Add the final assembly screenshot here.)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/f56c44da-c35b-4cfe-a0f6-51d065272a8f" />
+
 
 ## Result
 
 The 3D mechanical assembly consisting of three individual solid components was successfully represented and exported in STEP format.
 
 ## CAD / Assembly File
-https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
+
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
