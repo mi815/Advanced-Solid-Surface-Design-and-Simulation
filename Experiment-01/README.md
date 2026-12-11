@@ -25,6 +25,7 @@ To create a 3D solid model of a stepped mechanical support structure using CATIA
 
 ## Output Screenshot
 
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/83a113ee-1853-4797-b60c-a3cd40ee74bd" />
 
 
 ## Result
@@ -32,3 +33,5 @@ To create a 3D solid model of a stepped mechanical support structure using CATIA
 The 3D solid model of the stepped mechanical support structure was successfully created and exported in STEP format.
 
 ## CAD File
+
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
