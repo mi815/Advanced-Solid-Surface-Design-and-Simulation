@@ -26,7 +26,8 @@ To create a 3D surface model of a helical-fluted drill bit with a cylindrical sh
 
 ## Output Screenshot
 
-![Experiment 07 – Generative Shape Design](E7_GSD_preview.png)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/4fc0e7e0-e40f-4450-9ffb-2da814bb1494" />
+
 
 ## Result
 
@@ -34,4 +35,4 @@ The 3D surface model of a helical-fluted drill bit with a cylindrical shank and 
 
 ## CAD File
 
-https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
