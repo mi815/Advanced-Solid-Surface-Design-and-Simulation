@@ -25,11 +25,13 @@ To create a 3D solid model of a shaft-like mechanical component with a central r
 
 ## Output Screenshot
 
-(Add the final CATIA model screenshot here.)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/cda2065e-824b-4b07-a01f-d666cfe49705" />
+
 
 ## Result
 
 The 3D solid model of the shaft-like mechanical component with a central raised body and extended cylindrical ends was successfully represented and exported in STEP format.
 
 ## CAD File
- 
+
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
