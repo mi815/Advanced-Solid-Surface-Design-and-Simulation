@@ -27,7 +27,8 @@ To create a 3D solid model of a rectangular open-top housing with cylindrical fe
 
 ## Output Screenshot
 
-(Add the final CATIA model screenshot here.)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c509fe56-5101-4f3e-85be-d63d9eb5fd88" />
+
 
 ## Result
 
@@ -35,4 +36,4 @@ The 3D solid model of a rectangular open-top housing with two cylindrical featur
 
 ## CAD File
 
-(https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p)
+(https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing)
