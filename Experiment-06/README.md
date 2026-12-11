@@ -26,7 +26,8 @@ To create a circular dish-like surface model with a raised outer rim, concentric
 
 ## Output Screenshot
 
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/847d892f-a95e-47d8-b3f3-60d1433b7904" />
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/4204ca5f-4810-4986-9d7a-c4e6940ea20a" />
+
 
 ## Result
 
