@@ -29,6 +29,10 @@ To perform static structural analysis of a simply supported beam to study its de
 9. Run the simulation to evaluate the deformation and stress distribution.
 10. Review the simulation results and save the output files.
 
+## Screenshot
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/1f62defc-1402-4c64-8636-c3facfe69230" />
+
 
 ## Result
 
@@ -36,4 +40,4 @@ The simply supported beam model was prepared using AISI 1020 steel for static st
 
 ## Simulation File
 
-https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
+https://drive.google.com/file/d/1K7hiooHBCOK1RLe--mF5Jz3u18JMYWyr/view?usp=sharing
