@@ -24,10 +24,8 @@ To perform static structural analysis of a cantilever beam to evaluate its defor
 10. Save the simulation results and capture the output screenshots.
 
 
-
-
 ## Output Screenshots
-
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/8f959a63-8813-4df6-a281-76ccd0018202" />
 
 ## Result
 
@@ -35,4 +33,4 @@ The static structural analysis of the cantilever beam was performed to evaluate 
 
 ## Simulation File
 
-https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
+https://drive.google.com/file/d/1qi55u-Kuhgkg4m44hrlWdVhY3LXqDvRK/view?usp=sharing
