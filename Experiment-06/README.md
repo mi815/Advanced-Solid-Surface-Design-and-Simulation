@@ -26,7 +26,7 @@ To create a circular dish-like surface model with a raised outer rim, concentric
 
 ## Output Screenshot
 
-![Generative Surface Output](Output.png)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/847d892f-a95e-47d8-b3f3-60d1433b7904" />
 
 ## Result
 
@@ -34,4 +34,4 @@ The circular dish-like surface model with a raised outer rim, concentric surface
 
 ## CAD File
 
-https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
+https://drive.google.com/drive/folders/1R3MLLpzJqi0TOcS1Vo6RCEqU9CQ6gviQ?usp=sharing
